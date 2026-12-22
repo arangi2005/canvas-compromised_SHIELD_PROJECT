@@ -9,8 +9,8 @@ An interactive cybersecurity case study exploring the
 
 ## Overview
 
-Developed as part of the SHIELD Project for CSCI-B 430 
-(Security of Networked Systems) at Indiana University Bloomington.
+Developed as part of the SHIELD Project for INFO-I 230 
+(Analytical Foundations of Security) at Indiana University Bloomington.
 
 Canvas Compromised presents a technical yet accessible 
 breakdown of the security incident, its implications, 
